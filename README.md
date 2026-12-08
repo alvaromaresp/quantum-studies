@@ -1,4 +1,4 @@
-# Algoritmos de consulta em Qiskit
+# Algoritmos de base em Qiskit
 
 Código exploratório. Implementações de **Deutsch**, **Deutsch-Jozsa**, **Bernstein-Vazirani** e **Simon**, feitas acompanhando o IBM Quantum Learning e a disciplina de Computação Quântica (UFMG, 2026/1).
 
@@ -15,7 +15,7 @@ Todos seguem o mesmo esqueleto: **H → oráculo → H → medição**.
 
 ```
 .
-├── src/algoritmos_consulta/
+├── src/algoritmos_base/
 │   ├── circuitos.py            # compile_circuit (phase kickback), sample, measure_once
 │   ├── deutsch.py              # deutsch_function, dj_query, run_algorithm
 │   ├── bernstein_vazirani.py   # bv_query, bv_algorithm
@@ -36,7 +36,7 @@ jupyter lab notebooks/demo.ipynb
 ## Uso
 
 ```python
-from algoritmos_consulta import *
+from algoritmos_base import *
 
 run_algorithm(deutsch_function(2))   # 'balanced'
 run_algorithm(dj_query(3))           # 'constant' ou 'balanced'

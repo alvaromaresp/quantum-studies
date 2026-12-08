@@ -2,7 +2,7 @@
 
 from qiskit import QuantumCircuit
 
-from .circuitos import sample
+from .utils import sample
 
 
 def simon_circuit(function: QuantumCircuit) -> QuantumCircuit:

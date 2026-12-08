@@ -2,7 +2,7 @@
 
 from qiskit import QuantumCircuit
 
-from .circuitos import compile_circuit, measure_once
+from .utils import compile_circuit, measure_once
 
 
 def bv_query(s: str) -> QuantumCircuit:
